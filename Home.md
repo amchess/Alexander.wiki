@@ -11,3 +11,5 @@ Welcome to the Alexander wiki!
 
 [Handicap depth](https://github.com/amchess/Alexander/wiki/Handicap-depth)
 
+[Simulate human blunders](https://github.com/amchess/Alexander/wiki/Simulate-human-blunders)
+
