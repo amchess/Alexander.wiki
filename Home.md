@@ -14,3 +14,5 @@ Welcome to the Alexander wiki!
 [Simulate human blunders](https://github.com/amchess/Alexander/wiki/Simulate-human-blunders)
 
 [Avatar and Technical report](https://github.com/amchess/Alexander/wiki/Avatar-and-Technical-report)
+
+[Detailed play list](https://www.youtube.com/playlist?list=PLVj5ejsw2PYFj4Nxq2luOWOiCIIao_rQN)
