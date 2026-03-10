@@ -7,5 +7,5 @@ Welcome to the Alexander wiki!
 [Trace 
 (eval command)](https://github.com/amchess/Alexander/wiki/Trace (eval command))
 
-(Handicap mode)(https://github.com/amchess/Alexander/wiki/Handicap mode)
+[(Handicap mode)](https://github.com/amchess/Alexander/wiki/Handicap mode)
 
