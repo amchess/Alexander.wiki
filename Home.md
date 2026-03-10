@@ -9,3 +9,5 @@ Welcome to the Alexander wiki!
 
 [Handicap mode](https://github.com/amchess/Alexander/wiki/Handicap-mode)
 
+[Handicap depth](https://github.com/amchess/Alexander/wiki/Handicap-depth)
+
