@@ -5,5 +5,5 @@ Welcome to the Alexander wiki!
 [Overview](https://github.com/amchess/Alexander/wiki/Overview)
 
 [Trace 
-(eval command)](https://github.com/amchess/Alexander/wiki/Trace (eval command)
+(eval command)](https://github.com/amchess/Alexander/wiki/Trace (eval command))
 
